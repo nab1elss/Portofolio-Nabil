@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link id="favicon" rel="icon" href="../assets/images/favicon.png" type="image/png">
+    <title>Projects | Nabil (@nab1elss)</title>
+</head>
+<body>
+
+<header>
+    <a href="../index.html" class="logo" aria-label="Nabil Portfolio Home">
+        <img draggable="false" src="../assets/images/logo-nabil.png" alt="Nabil" class="logo-img">
+    </a>
+
+    <div id="menu" class="fas fa-bars" aria-label="Toggle Navigation"></div>
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#skills">Skills</a></li>
+            <li><a class="active" href="./index.html">Projects</a></li>
+            <li><a href="../index.html#experience">Journey</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="work" id="work">
+    <h2 class="heading"><i class="fas fa-laptop-code"></i> All <span>Projects</span></h2>
+    <p class="section-sub">Complete showcase of repositories from github.com/nab1elss</p>
+
+    <div id="filters" class="button-group">
+        <button class="btn is-checked" data-filter="all">All Projects</button>
+        <button class="btn" data-filter="fullstack">Full-Stack</button>
+        <button class="btn" data-filter="frontend">Frontend &amp; UI</button>
+    </div>
+
+    <div class="box-container" id="allProjectsGrid"></div>
+
+    <div class="backbtn">
+        <a href="../index.html#work" class="btn">
+            <i class="fas fa-arrow-left"></i>
+            <span>Back to Home</span>
+        </a>
+    </div>
+</section>
+
+<a href="#work" class="fas fa-angle-up" id="scroll-top" aria-label="Scroll Top"></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="./script.js"></script>
+</body>
+</html>
